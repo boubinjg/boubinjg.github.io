@@ -3,7 +3,7 @@ main:
   - title: "CV"
     url: /files/CV.pdf
   - title: "Research"
-    url: /portfolio/
+    url: /research/
   - title: "Teaching"
     url: /teaching/
   - title: "Clock"
